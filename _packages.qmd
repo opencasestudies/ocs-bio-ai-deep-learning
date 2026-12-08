@@ -9,6 +9,10 @@ Fill out the table and add rows as necessary providing a link to the source and 
 
 We will begin by loading the packages that we will need:
 
+::: {.panel-tabset}
+
+## R
+
 ```{r}
 #add library() calls
 library(here)
@@ -18,6 +22,19 @@ Package    | Use
 ---------- |-------------
 [{Package Name}]({Documentation URL}){target="_blank"}      | {Package use}
 [{Package Name}]({Documentation URL}){target="_blank"}      | {Package use}
-
+[sessioninfo](https://doi.org/10.32614/CRAN.package.sessioninfo) | Provides information about the current R session, including package versions
 
 The first time we use a function, we will use the `::` to indicate which package we are using. Unless we have overlapping function names, this is not necessary, but we will include it here to be informative about where the functions we will use come from.
+
+## Python
+
+```{python}
+import pandas as pd
+```
+
+Package    | Use
+---------- |-------------
+[{Package Name}]({Documentation URL}){target="_blank"}      | {Package use}
+[{Package Name}]({Documentation URL}){target="_blank"}      | {Package use}
+
+:::
