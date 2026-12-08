@@ -1,0 +1,9 @@
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    document.querySelectorAll("img[alt]").forEach(function(img) {
+        if (!img.hasAttribute("title") && img.alt.trim() !== "") {
+            img.setAttribute("title", img.alt);
+        }
+    });
+});
+</script> 
