@@ -14,13 +14,13 @@ website:
     logo: "assets/Bio-OCS_Logo.png"
     foreground: "#1B365D"
   google-analytics:
-    tracking-id: "G-MFRJSR7FLK"
+    tracking-id: "G-5R5B1JFCGE"
   page-footer:
     left: |
       This book was built with <a href="https://quarto.org/" style="color: #0000FF;">Quarto</a> using
       <a href="https://github.com/opencasestudies/ocs-template-quarto" style="color: #0000FF;">OTTR</a>.
     center: |
-      All illustrations <a href="hhttps://creativecommons.org/licenses/by-nc/4.0/us/" style="color: #0000FF;">CC BY-NC 4.0. </a>
+      All illustrations <a href="https://creativecommons.org/licenses/by-nc/4.0/us/" style="color: #0000FF;">CC BY-NC 4.0. </a>
       <br>
       All other materials <a href= "https://creativecommons.org/licenses/by-nc/4.0/us/" style="color: #0000FF;"> CC BY-NC 4.0 </a> unless noted otherwise.
     right:
@@ -34,7 +34,13 @@ glossary:
 
 brand: _brand.yml
 format:
-  html:
+  wordcount-html:
+    citeproc: false
+    filters:
+      - at: pre-quarto
+        path: _extensions/andrewheiss/wordcount/citeproc.lua
+      - at: pre-quarto
+        path: _extensions/andrewheiss/wordcount/wordcount.lua
     code-copy: true
     code-block-bg: true
     grid:
@@ -45,6 +51,14 @@ format:
     toc: true
     toc-location: left
     license: "CC BY-NC 4.0"
+    include-in-header:
+      text: |
+        <script src="assets/ai-disclaimer-sync.js"></script>
+    include-after-body: assets/img-hovertext.html
 
 filters:
-  - auto-add-ai-disclaimer.lua
+  - assets/auto-add-ai-disclaimer.lua
+  - multibib
+  - assets/expandable-boxes.lua
+validate-yaml: false
+citeproc: false
