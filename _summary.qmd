@@ -22,4 +22,31 @@ construct a plot here that summarizes the conclusions found in the data, if appl
 (connecting to a main question if possible)
 -->
 
+## **Decision Point Map**
+***
+
+<!--
+Use google slides to make a decision point map (use a separate google slide deck just for this slide). Link the decision points in your decision point map to decision point boxes throughout the case study (see the data import section for an example of a decision point box with an anchor above the box for linking). Download the decision point map as a pdf and add it to team's Google Drive, setting the sharing link such that anyone with the link can view the file. Copy and paste the URL, replacing the `src` option below. However, for that link, replace the "view?usp=drive_link" or equivalent part at the end of the URL with "preview". Adjust the "height" parameter to fit the size of your decision map. Otherwise the iframe will need to be scrolled, displaying only portions or bands of the image. Adjust the "border-top" size as well/as needed to make the border more even. This example is based on the version control decision point map, also see [this example](https://docs.google.com/presentation/d/1VvmzKWBNHWQZW7XkDh1X43Zjhf7eEBMGYr3ac_80sCA/edit?slide=id.p#slide=id.p) from the containers case study with a different format.
+
+
+-->
+
+Example with links to decision points
+
+```{=html}
+  <iframe src="https://drive.google.com/file/d/1kRFkqARG0TRLld9-K6UrT6P0OuG3dYyE/preview" width="100%" height="400px" allow="autoplay" style="border: none; border-top: 10px solid #000000"></iframe>
+```
+
+Testing longer format
+
+```{=html}
+  <iframe src="https://drive.google.com/file/d/15dY2OpEERZ0ZXJBGhSIKVtraMpmS-qBh/preview" width="100%" height="550px" allow="autoplay" style="border: none; border-top: 10px solid #000000"></iframe>
+```
+
+Testing another longer format
+
+```{=html}
+  <iframe src="https://drive.google.com/file/d/1fx_a4PYxUCUtE0heuNSdOCJMA_aUC4SX/preview" width="100%" height="535px" allow="autoplay" style="border: none; border-top: 10px solid #000000"></iframe>
+```
+
 ***
