@@ -1,8 +1,9 @@
 ---
-title: |
-  | **Biomedical Open Case Studies:**
-  | **Building a Neural Network-Based Epigenetic Clock in R Using _scorcher_**
-bibliography: resources/references.bib
+title: "**Biomedical Open Case Studies: {Fill In Title}**"
+lightbox: true
+bibliography: 
+  main: resources/references.bib
+  motivational: resources/motivational_refs.bib
 include-sections:
   stat-los: false
   lo-map: true
@@ -11,10 +12,6 @@ include-sections:
   data-wrangling: true
   data-viz: true
   data-analysis: true
-glossary:
-  path: glossary.yml
-  popup: click
-  show: true
   main-q-table: true
 ---
 
@@ -27,11 +24,29 @@ glossary:
   Examples in the documentation range from including images and videos to including margin notes, annotating code, and linking within a document.
 -->
 
+<!-- 
+The following css code enables the tabset sections to have light yellow by default and white if we use .white when we initiate it. The disclaimer tabset section in the frontmatter shows how to change the background to white. Note that this needs to be done here in the index qmd files, not the css file, as quarto overrides it otherwise. So please do not remove the css code below. 
+-->
+
+```{css, echo = FALSE}
+.panel-tabset .tab-content{
+  background-color: lightyellow;
+```
+
+```{css, echo = FALSE}
+.panel-tabset.white .tab-content{
+  background-color: white;
+```
+
 {{< include _main_image.qmd >}}
 
 {{< include _ocs_frontmatter.qmd >}}
 
+\
+
 {{< include _motivation.qmd >}}
+
+{{< include _motivational_refs.qmd >}}
 
 {{< include _main_question.qmd >}}
 
@@ -42,7 +57,6 @@ glossary:
 {{< include _lo_map.qmd >}}
 
 :::
-
 
 {{< include _context.qmd >}}
 
@@ -104,7 +118,8 @@ glossary:
 ***
 
 ```{r}
-devtools::session_info()
+options(width = 120)
+sessioninfo::session_info()
 ```
 
 {{< include _acknowledgements.qmd >}}
