@@ -82,7 +82,7 @@ function remove_all_tables_images (blks)
 end
 
 function is_ref_div (blk)
-  return (blk.t == "Div" and blk.identifier == "refs")
+  return (blk.t == "Div" and blk.identifier:match("^refs%-") ~= nil)
 end
 
 function get_all_notes (blks)
