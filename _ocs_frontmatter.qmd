@@ -1,3 +1,9 @@
+---
+params:
+  wordcount: |
+    {{< time-estimate >}}
+---
+
 <!--
 The disclaimer block, license block, and funding info generally will not need updated
 
@@ -5,7 +11,9 @@ Please update the access information (e.g., github link and data access)
 as well as any system or server requirements to work with the data
 -->
 
-::: {.panel-tabset .frontmatter-tabs}
+<!-- this is how we add a tabset section that is not yellow -->
+
+::: {.panel-tabset .white .frontmatter-tabs}
 
 #### Disclaimer
 
@@ -14,7 +22,7 @@ as well as any system or server requirements to work with the data
 Disclaimer
 ::::
 ::::{.inner_block}
-The purpose of the [Open Case Studies](https://opencasestudies.github.io){target="_blank"} project is **to demonstrate the use of various data science methods, tools, and software in the context of messy, real-world data**. A given case study does not cover all aspects of the research process, is not claiming to be the most appropriate way to analyze a given data set, and should not be used in the context of making policy or clinical decisions without external consultation from scientific experts or medical care professionals. In addition, due to size constraints, datasets used within a case study may be subset of the original/full dataset.
+The purpose of the [Open Case Studies](https://opencasestudies.github.io){target="_blank"} project is **to demonstrate the use of various data science methods, tools, and software in the context of messy, real-world data**. A given case study does not cover all aspects of the research process, is not claiming to be the most appropriate way to analyze a given data set, and should not be used in the context of making policy or clinical decisions without external consultation from scientific experts or medical care professionals. In addition, due to size constraints, datasets used within a case study may be a subset of the original/full dataset.
 ::::
 :::
 
@@ -25,7 +33,7 @@ The purpose of the [Open Case Studies](https://opencasestudies.github.io){target
 License information
 ::::
 ::::{.inner_block}
-This work is licensed under the Creative Commons Attribution-NonCommercial 4.0 [(CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.en){target="_blank"}  United States License.
+This work is licensed under the Creative Commons Attribution-NonCommercial 4.0 [(CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.en){target="_blank"} United States License unless otherwise noted.
 ::::
 :::
 
@@ -40,11 +48,11 @@ This work is funded through the National Institutes of Health, specifically the 
 ::::
 :::
 
-#### Citation
+#### Cite
 
 {{< include _cite.qmd >}}
 
-#### GitHub Repository 
+#### GitHub  
 
 <!--
 UPDATE: ACCESS Information (github source and data)
@@ -73,12 +81,38 @@ If the data isn't in the main github repository, be sure to describe and link to
 Keywords
 ::::
 ::::{.inner_block}
-* Keyword 1
-* Keyword 2
-* Keyword 3
-* ...Keyword n
+* **Keyword 1**: Brief description
+* **Keyword 2**: Short definition
+* **Keyword 3**: Quick note 
+* ...
+* **Keyword n**: Small background
 
 <!-- Note that keywords should be the types of words that you'd use for a conference abstract or grant submission; focus on the emerging tech or best practice that is being covered as well as the specific part of the task/analysis/visualization that is being shown. Just a quick way to overview what skills/topics are part of the case study -->
+
+::::
+:::
+
+#### Reviewers
+
+:::{.reviewer_box}
+::::{.reviewer_box_header}
+Case study reviewers
+::::
+::::{.inner_block}
+
+* [Reviewer 1] provided their expert review throughout the development of this case study for the __ topic.
+* [Reviewer 2] provided their expert review in the planning, analysis, and narrative phases of development of this case study for the __ topic.
+* Ethicist [Jodyn Platt] provided their expert review of the ethical considerations of the case study.
+* [Reviewer q] provided their expert review on the educational strategies used throughout this case study.
+
+<!--
+Author information
+-->
+
+[Reviewer 1]: some_url.html
+[Reviewer 2]: some_other_url.html
+[Jodyn Platt]: https://sph.umich.edu/faculty-profiles/platt-jodyn.html 
+[Reviewer q]: final_url.html
 
 ::::
 :::
@@ -99,7 +133,109 @@ Add a list of prerequisites here.
 ::::
 :::
 
+## How to Use This Case Study 
 
+::: {style="border: 4px solid black; padding: 1em;"}
+
+The purpose of this collection of case studies is to provide experiential guides that demonstrate the process and decision-making involved in working with real data (or use of a data science best practice). 
+
+**Estimated Reading Time: ** {{< time-estimate >}} minutes (Allow additional time to follow along and perform the activities.)
+
+<details><summary>**How is this calculated?**</summary>
+
+The total reading time is based on an average adult reading speed of 200 words per minute. The word count is determined using a [quarto word count extension](https://github.com/andrewheiss/quarto-wordcount).
+
+</details>
+
+This case study is modular, which means that you can work through the full case study, or choose sections that focus on the desired skills that you would like to learn and practice. The [learning objective map](add link to objective map here!) can be used to determine which sections of the case study correspond with each learning objective. 
+
+The [continued learning section](add link to continued learning section) at the end of the case study will provide suggestions to practice the skills learned in the case study and to continue learning. 
+
+All images:
+
+* have screen-readable alt text which can also be viewed by hovering over an image for several seconds.
+* can be enlarged by clicking on the image.
+ 
+
+<!--
+Fill in links to objective map and continued learning section above and to decision map within the decision point box below, and then delete this paragraph. 
+-->
+
+<details><summary>Click here to learn more about the format of this case study:</summary>
+
+:::: {.panel-tabset}
+
+## Instructions
+
+Instructions will appear in yellow tabs throughout the case study.
+::::
+
+::::{.definition_box}
+:::::{.definition_box_header}
+Definition
+:::::
+:::::{.inner_block}
+Definition boxes will define key terms for the case study. Other terms that may be unfamiliar will be included in the glossary. These terms will appear in the case study highlighted with purple text, and can be clicked on to see the definition, such as {{< glossary "Term 1" >}}.
+:::::
+::::
+
+::::{.think_question}
+:::::{.think_question_header}
+Question opportunity
+:::::
+:::::{.inner_block}
+Question opportunities will give you the chance to test your comprehension.
+
+<details><summary>Answer</summary>
+Some questions will have answers that can be clicked-to-expand to evaluate your own responses.
+</details>
+:::::
+::::
+
+::::{.reproducibility}
+Reproducibility boxes will highlight specific reproducibility guidelines or best practices as they come up within the case study.
+::::
+
+::::{.decision-point}
+
+Decision point boxes can be expanded to describe considerations around a decision that must be made in a specific step of the case study. The full set of decision points will be summarized in the [decision point map](link to decision point map).
+
+::::
+
+::::{.troubleshooting}
+
+Troubleshooting boxes can be expanded to describe a common problem that may occur at a specific step of the case study, as well as ways to troubleshoot the problem.
+
+::::
+
+::::{.ai-considerations .no-disclaimer}
+
+AI use consideration boxes will make suggestions for specific tasks or particular cautions. Margin notes provide more details. Please carefully review these notes if using AI for your own work.
+
+<u>Context:</u>
+
+Context for the specific AI use will be provided here.
+
+<u>Suggested Prompt:</u>
+
+```{ .default .code-overflow-wrap }
+Suggested prompts to be copied and pasted will be provided here. 
+```
+
+<u>Validation:</u>
+Additional guidance to check or validate the AI response will be provided here. 
+
+::::
+
+</details>
+
+While these case studies follow similar formats and include the same sections and components, they each have some unique elements. 
+
+<!--
+Describe what is unique about this case study, or remove this paragraph!*
+-->
+
+:::
 
 <!--
 UPDATE: SYSTEM, SERVER, or MOCK COMPUTING Information:

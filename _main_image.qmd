@@ -1,10 +1,17 @@
-#### {.outline }
 
 <!--
-Replace the `img/mainplot.png` image with the appropriate case study image or consider using ottrpal::include_slide() with a publicly viewable slide deck as needed.
-See image here for example: https://www.opencasestudies.org/ocs-bp-school-shootings-dashboard/
+Replace the image with the appropriate case study slide image with a publicly viewable slide deck.
+See slidedeck here for example: https://docs.google.com/presentation/d/1TEi1D35oiiC21mYR0cKjWuOOpuxm3fTGyCXSqFmjL3I/edit?slide=id.g3f9c5fef626_0_3&pli=1#slide=id.g3f9c5fef626_0_3
+See image here for example: https://www.opencasestudies.org/ocs-bio-version-control/
 -->
 
-![](img/mainplot.png){fig-alt="Map showing amount of pollution across the US localized to monitors." width=800 .lightbox}
+:::{.outline }
+```{r, fig.alt="Version control can help you keep track of changes over time, simplifying collaboration and letting you easily return to a previous version.", echo = FALSE, fig.align = "center"}
+ottrpal::include_slide("https://docs.google.com/presentation/d/1dVlbb-CMqwnDu76bsForw-inZUpXmmNRyHz3s-yZSJ0/edit?slide=id.p#slide=id.p")
+```
+:::
 
-####
+<!--
+please keep the following \ for a line break between the image and disclaimers
+-->
+\
